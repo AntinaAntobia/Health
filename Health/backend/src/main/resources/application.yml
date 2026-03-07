@@ -1,0 +1,23 @@
+
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:binhaidb
+    driverClassName: org.h2.Driver
+    username: sa
+    password: 
+  h2:
+    console:
+      enabled: true
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+app:
+  jwt:
+    secret: bGlnaHR3ZWlnaHQtaGVhbHRoLW1nbXQtc3lzdGVtLXNlY3JldC1rZXk=
+    expirationMs: 86400000
